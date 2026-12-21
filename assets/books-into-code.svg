@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="512" height="512" role="img" aria-labelledby="name">
+  <title id="name">Books Into Code</title>
+  <rect width="256" height="256" fill="#0d1223"/>
+  <clipPath id="book">
+    <path d="M40 65 103 85 Q120 90 126 99 V122 L135 94 Q136 90 140 89 L216 65 V169 Q145 181 128 198 Q111 181 40 169 Z"/>
+  </clipPath>
+  <g clip-path="url(#book)">
+    <path fill="#fff" fill-rule="evenodd" d="
+      M40 65 H216 V198 H40 Z
+      M102 98 57 125 V137 L102 165 V149 L74 131 102 114 Z
+      M154 98 199 125 V137 L154 165 V149 L182 131 154 114 Z"/>
+    <path fill="#ff365e" d="M106 196 137 82 H149 L118 196 Z"/>
+  </g>
+</svg>
