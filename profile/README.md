@@ -8,18 +8,18 @@
 
 ### [西游记 · Journey to the West](https://github.com/book-into-code/xiyouji)
 
-唐僧一路上在哪些地方念过紧箍咒？
+第二十七回，`转身(悟空, 同行, 离队)` 改写了 `State`。删去这一笔，第三十一回的归队还能执行吗？
 
-Where along the road does Tang Sanzang chant the headband spell on Wukong?
+In chapter 27, Wukong leaves the party. If you skip that event, what happens when he tries to rejoin in chapter 31?
 
-[查紧箍的来历 / Trace the headband](https://book-into-code.github.io/xiyouji/#treasures/%E7%B4%A7%E7%AE%8D)　·　[西游演算 / Atlas](https://book-into-code.github.io/xiyouji/)　·　[逐回阅读 / Read](https://book-into-code.github.io/xiyouji/reader.html)　·　[改写第二十七回 / Rewrite chapter 27](https://book-into-code.github.io/xiyouji/play/?pause&event=27.5.3&panel=edit)
+[天书 · `struct State` / Rust](https://book-into-code.github.io/xiyouji/)　·　[试演第二十七回 / Try chapter 27](https://book-into-code.github.io/xiyouji/reader.html?lab=c27-s5-e3)　·　[逐回阅读 / Read](https://book-into-code.github.io/xiyouji/reader.html)　·　[查紧箍的来历 / Trace the headband](https://book-into-code.github.io/xiyouji/#treasures/%E7%B4%A7%E7%AE%8D)
 
 ### [香港基本法 · Hong Kong Basic Law](https://github.com/book-into-code/hk-basic-law)
 
-同樣是 90 人出席、50 票贊成，為甚麼換一種提案，表決結果就變了？
+用 `ClauseQuery` 查詢第二十七條中標作「權利」的規範。把範圍從一條改為整章，看看同一個方法會找到哪些條目。
 
-With 90 members present and 50 in favour, why does the result change with who introduced the bill?
+Use `ClauseQuery` to find entries marked as rights in Article 27, then run the same method on the whole chapter.
 
-[條文圖譜 / Atlas](https://book-into-code.github.io/hk-basic-law/)　·　[逐條研讀 / Read](https://book-into-code.github.io/hk-basic-law/reader.html)　·　[試算立法會表決 / Try a LegCo vote](https://book-into-code.github.io/hk-basic-law/#lab/government)
+[源碼 · `trait ClauseQuery` / Rust](https://book-into-code.github.io/hk-basic-law/)　·　[逐條研讀 / Read](https://book-into-code.github.io/hk-basic-law/reader.html)　·　[試算立法會表決 / Try a LegCo vote](https://book-into-code.github.io/hk-basic-law/#lab/government)
 
 <sub>两部书的正文与界面目前均为中文。 Both books and their interfaces are currently in Chinese only.</sub>
